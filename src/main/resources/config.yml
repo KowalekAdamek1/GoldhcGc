@@ -1,0 +1,6 @@
+economy:
+  starting-balance: 500.0
+  podloz-price-per-block: 1.0
+wallet:
+  title: "✦  G E N C A S H  /  P O R T F E L  ✦"
+  bank-interest: 0.0

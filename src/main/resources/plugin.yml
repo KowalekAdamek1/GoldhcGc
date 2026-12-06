@@ -1,0 +1,21 @@
+name: GenCash
+version: 4.0.0
+main: pl.gencash.GenCash
+api-version: '1.21'
+author: GenCash
+description: GenCash Reborn - wallet, economy, ranks and spawn core
+commands:
+  portfel: {description: Otwiera nowy portfel, usage: /portfel}
+  kasa: {description: Pokazuje saldo, usage: /kasa [gracz]}
+  przelej: {description: Przelewa vPLN, usage: /przelej <gracz> <kwota>}
+  podloz: {description: Kupuje blok pod nogi, usage: /podloz <kwota>}
+  spawn: {description: Teleportuje na spawn, usage: /spawn}
+  setspawn: {description: Ustawia spawn, usage: /setspawn, permission: gencash.admin}
+  gencash: {description: Administracja GenCash, usage: /gencash <setkasa|dodaj|reload>, permission: gencash.admin}
+permissions:
+  gencash.staff.helper: {default: false}
+  gencash.staff.jrmod: {default: false}
+  gencash.staff.mod: {default: false}
+  gencash.staff.admin: {default: false}
+  gencash.staff.headadmin: {default: false}
+  gencash.admin: {default: op}
